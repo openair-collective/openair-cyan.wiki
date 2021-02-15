@@ -1,5 +1,4 @@
 # Cyan: Open-Source Micro Direct Air Carbon Capture
-
 # Assembly Instructions
 
 **Purpose:** These are instructions to build a DIY DACC unit for home or classroom use. 
