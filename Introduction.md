@@ -1,4 +1,4 @@
-## Cyan: Open-Source Micro Direct Air Carbon Capture
+# Cyan: Open-Source Micro Direct Air Carbon Capture
 
 # Assembly Instructions
 
