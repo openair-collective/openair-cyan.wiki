@@ -9,9 +9,7 @@
 **Minimal parts cost:** <$20. All the bells and whistles mentioned: about $100.
 
 A live version of this document can be found on our Cyan Google Drive [here](https://drive.google.com/drive/folders/1jJmSW5A4CJa3AI3WlE5lJOv2GNdNztFd?usp=sharing).
-
-# Introduction    
-
+  
 The goal of this project was to build a high-efficiency, very low cost direct air carbon capture (DACC) system. We call the system Cyan in honor of Violet, OpenAir’s moisture swing sorbent DACC, and also in honor of cyanobacteria, whose combined efforts transformed the early Earth’s atmosphere. Similarly, we believe millions of distributed, consumer-scale DACC units could someday complement large-scale DACC efforts and make a difference when it comes to climate change. This unit will not solve the climate crisis alone, but many of these will open doors to discussion, education, behavior changes, modifications, and further R&D to improve the state of DACC. And that is what we desperately need to limit the possibility of dangerous warming.
 
 ## Chemistry and Benefits
