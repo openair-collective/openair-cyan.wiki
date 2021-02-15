@@ -1,6 +1,8 @@
 The fan has two sides, each with four corners with anti-vibration foam pieces held in place by screws. The fan grilles are also held in place with these screws. The fan will blow air in the direction of back to front, so when we mount the fan on the side of the box, we expect it to pull air from inside and push it outside.
 
+<p align="center">
 ![Computer fan](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/computer_fan_actual.png)
+</p>
 
 We will use one of the fan grilles as a template for where to drill holes into the side of the box, as well as where to cut the circular hole that will let the air through.
 
