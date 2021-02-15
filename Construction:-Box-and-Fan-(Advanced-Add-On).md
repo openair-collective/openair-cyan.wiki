@@ -21,4 +21,6 @@ Once the hole is cut, on the inside, take the 4 screws and back grille from the 
 
 For the input vent, repeat the hole-cutting process on the opposite side of the box from the fan, using the 8/32” screws and nuts provided with the safety grilles to add two safety grilles, one on the inside and one on the outside. The screws should face inward for best appearance.
 
+Here is a picture of the fan from the side. The input vent is on the opposite side.
+
 ![Fan from side](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/box_fan_side.png)
