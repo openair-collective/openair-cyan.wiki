@@ -10,7 +10,7 @@
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/cyan_side_view.png" alt="Complete System (advanced)">
-</div>
 <br>
 
 A live version of this document can be found on our Cyan Google Drive [here](https://drive.google.com/drive/folders/1jJmSW5A4CJa3AI3WlE5lJOv2GNdNztFd?usp=sharing).
+</div>
