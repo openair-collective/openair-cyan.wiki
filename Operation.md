@@ -1,6 +1,7 @@
 Measure out a desired quantity of Ca(OH)2 for your test and add it to a coffee filter that has already been weighed without Ca(OH)2 added to it. Place the coffee filter onto the HDX lid that is within the humidifier box. Close the lid and run the air pump for your desired amount of time. The powder will start to clump up and form cracks as humidification takes place.
 
-![Humidified material](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/humidified_material.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/humidified_material.png" alt="Humidified material">
 
 ## Calculating CO2 Uptake
 
