@@ -9,3 +9,11 @@ Place the container inside the box. It should fit very nicely and effectively di
 Fill the box up to the level of the container lid with water. Allow the water to go into the container as well. The water level should be up to the top of the lid (the whole container should be submerged).
 
 Place the air stone so that it is on its side, alongside the submerged container. One of the back corners near the box’s hinge is a good place. You may wish to drill a hole in the lid to allow the air tubing to easily pass through. We did not find a hole necessary, as the lid can be snapped mostly shut with the air tubing in place.
+
+Place the HDX quart container lid on top of the hummus container lid. It will float in place and should not sink. This is shown below.
+
+![View of inner reaction chamber with lid](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber_w_lid.png)
+
+When ready to do a run, you will add a coffee filter with the desired amount of Ca(OH)2 onto the HDX lid, close the box lid, then plug in the air pump and let it run for your desired amount of time (below).
+
+![View of reaction chamber and pump](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber_w_lid.png)
