@@ -2,6 +2,7 @@ Measure out a desired quantity of Ca(OH)2 for your test and add it to a coffee f
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/humidified_material.png" alt="Humidified material">
+</div>
 
 ## Calculating CO2 Uptake
 
