@@ -4,7 +4,7 @@ Cut about 1 foot of air tubing (this may be too short for your needs, but ideal 
 
 Place the container inside the box. It should fit very nicely and effectively divide the space between the upper and lower halves of the box.
 
-`![View of inner reaction chamber](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber.png)`
+![View of inner reaction chamber](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber.png)
 
 Fill the box up to the level of the container lid with water. Allow the water to go into the container as well. The water level should be up to the top of the lid (the whole container should be submerged).
 
