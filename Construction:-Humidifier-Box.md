@@ -16,4 +16,4 @@ Place the HDX quart container lid on top of the hummus container lid. It will fl
 
 When ready to do a run, you will add a coffee filter with the desired amount of Ca(OH)2 onto the HDX lid, close the box lid, then plug in the air pump and let it run for your desired amount of time (below).
 
-![View of reaction chamber and pump](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber_w_lid.png)
+![View of reaction chamber and pump](https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/reaction_chamber_and_pump.png)
