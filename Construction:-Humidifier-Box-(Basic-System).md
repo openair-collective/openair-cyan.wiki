@@ -4,11 +4,9 @@ Cut about 1 foot of air tubing (this may be too short for your needs, but ideal 
 
 Place the container inside the box. It should fit very nicely and effectively divide the space between the upper and lower halves of the box.
 
-
 <div align="center">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber.png" alt="View of inner reaction chamber">
 </div>
-
 
 Fill the box up to the level of the container lid with water. Allow the water to go into the container as well. The water level should be up to the top of the lid (the whole container should be submerged).
 
@@ -20,15 +18,12 @@ Place the HDX quart container lid on top of the hummus container lid. It will fl
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/inside_reaction_chamber_w_lid.png" alt="View of inner reaction chamber with lid">
 </div>
 
-
 When ready to do a run, you will add a coffee filter with the desired amount of Ca(OH)2 onto the HDX lid, close the box lid, then plug in the air pump and let it run for your desired amount of time (below).
-
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/loading_reaction_chamber.png" alt="Dry filter and input material">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/reaction_chamber_and_pump.png" alt="View of reaction chamber and pump">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/wet_filter_and_material.png" alt="Humidified filter and input material">
 </div>
-
 
 If you wish to speed up the drying process after you remove the coffee filter (i.e. to weigh the product and find out how much CO2 you obtained), please go on to the next section which is the box and fan assembly.
