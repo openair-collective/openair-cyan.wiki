@@ -37,3 +37,8 @@ Here is a picture of the fan from the side. The input vent is on the opposite si
 <div align="center">
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/box_fan_side.png" alt="Fan from side">
 </div>
+
+<div align="center">
+<a href="https://github.com/openair-collective/openair-cyan/wiki/03_Construction:-Humidifier-Box-(Basic-System)">< Prev</a> - 
+<a href="https://github.com/openair-collective/openair-cyan/wiki/05_Operation-and-Experimentation">Next ></a>
+</div>
