@@ -12,5 +12,5 @@
 <img src="https://raw.githubusercontent.com/openair-collective/openair-cyan/main/images/assemblyinst/cyan_side_view.png" alt="Complete System (advanced)">
 </div>
 <div align="left">
-[Next >](https://github.com/openair-collective/openair-cyan/wiki/01_Introduction)
+<a href="https://github.com/openair-collective/openair-cyan/wiki/01_Introduction">Next ></a>
 </div>
