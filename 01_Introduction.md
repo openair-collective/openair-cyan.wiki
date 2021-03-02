@@ -25,5 +25,5 @@ Also, since the aquarium air pump does not have a grounding plug (the case for m
 
 <div align="center">
 <a href="https://github.com/openair-collective/openair-cyan/wiki">< Prev</a> - 
-<a href="https://github.com/openair-collective/openair-cyan/wiki/01_Introduction">Next ></a>
+<a href="https://github.com/openair-collective/openair-cyan/wiki/02_Tools,-Skills,-and-Assembly-Time-Required">Next ></a>
 </div>
