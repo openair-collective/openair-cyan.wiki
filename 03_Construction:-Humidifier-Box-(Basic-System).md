@@ -27,3 +27,8 @@ When ready to do a run, you will add a coffee filter with the desired amount of 
 </div>
 
 If you wish to speed up the drying process after you remove the coffee filter (i.e. to weigh the product and find out how much CO2 you obtained), please go on to the [next section](https://github.com/openair-collective/openair-cyan/wiki/Construction:-Box-and-Fan-(Advanced-Add-On)) which is the box and fan assembly.
+
+<div align="center">
+<a href="https://github.com/openair-collective/openair-cyan/wiki/02_Tools,-Skills,-and-Assembly-Time-Required">< Prev</a> - 
+<a href="https://github.com/openair-collective/openair-cyan/wiki/04_Construction:-Box-and-Fan-(Advanced-Add-On)">Next ></a>
+</div>
