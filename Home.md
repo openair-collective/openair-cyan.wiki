@@ -1,9 +1,5 @@
 # Cyan: Open-Source Micro Direct Air Carbon Capture
 
-<div align="center">
-<img src="https://github.com/openair-collective/openair-cyan/blob/main/images/licenses/licenses.svg" width="300" alt="Open Licenses" />
-</div>
-
 **Purpose:** These are instructions to build an open hardware, DIY DACC unit for home or classroom use. 
 
 **Expected results:** an up to 12.5% weight increase from CO2 uptake over the course of a 16-hour period when starting with 10 g input material. This translates into about a 2.1 g CO2 uptake obtainable during a single run. The average has been about 1.7 g across multiple runs.
