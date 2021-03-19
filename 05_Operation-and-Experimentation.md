@@ -42,7 +42,7 @@ The unit is fine to sit closed for long periods of time. If you leave the water 
 
 ## Disposal/Reuse
 
-Calcium carbonate is a safe material that surrounds any unreacted Ca(OH)2. Over time, even the unreacted Ca(OH)2 will get carbonated. Disposal should be the same for typical soil materials. Calcium carbonate also has [many uses](https://sciencestruck.com/uses-of-calcium-carbonate). Note that just because this link includes many medical applications of CaCO3 does not mean you should ingest it - this rule applies for any product you might produce. However, It is fine to use it in the garden as a treat for tomatoes!
+Calcium carbonate is a safe material that surrounds any unreacted Ca(OH)2. Over time, even the unreacted Ca(OH)2 will get carbonated. Disposal should be the same for typical soil materials. Calcium carbonate also has [many uses](https://sciencestruck.com/uses-of-calcium-carbonate). Note that just because this link includes many medical applications of CaCO3 does not mean you should ingest it - this rule applies for any product you might produce. However, it is fine to use it in the garden as a <a href="https://www.thegardenprepper.com/homemade-calcium-for-tomato-plants/">treat for tomatoes</a>! It can also be mixed in a 1:1 mixture with cement to form figurines, tiles, bricks, and other creative works.
 
 <div align="center">
 <a href="https://github.com/openair-collective/openair-cyan/wiki/04_Construction:-Box-and-Fan-(Advanced-Add-On)">< Prev</a>
